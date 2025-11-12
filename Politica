@@ -1,0 +1,51 @@
+Política de Privacidad de Titimichi
+
+Última actualización: 12 de noviembre de 2025
+
+Titimichi es una aplicación gratuita desarrollada con el propósito de crear eventos e invitaciones personalizadas. Esta Política de Privacidad explica cómo se manejan los datos y permisos dentro de la aplicación.
+
+1. Información general
+
+Titimichi no recopila, almacena ni comparte información personal de los usuarios. Toda la información generada y utilizada dentro de la aplicación permanece en el dispositivo del usuario.
+
+2. Permisos utilizados
+
+La aplicación solicita los siguientes permisos:
+
+Cámara (android.permission.CAMERA)
+Se utiliza únicamente para tomar fotografías que el usuario desee asociar a un evento o invitación.
+
+Leer almacenamiento (android.permission.READ_EXTERNAL_STORAGE o android.permission.READ_MEDIA_IMAGES)
+Se utiliza para seleccionar imágenes desde la galería del dispositivo y agregarlas a los eventos.
+
+Escribir almacenamiento (android.permission.WRITE_EXTERNAL_STORAGE)
+Se utiliza únicamente para guardar las imágenes o invitaciones generadas por el usuario en su propio dispositivo.
+
+Ninguna de estas imágenes o datos son enviados a servidores externos ni compartidos con terceros.
+
+3. Funcionamiento sin conexión
+
+Titimichi funciona completamente sin conexión a Internet.
+Todos los datos, imágenes y códigos QR generados son guardados localmente en el dispositivo del usuario.
+
+4. Datos personales
+
+Titimichi no solicita registro, inicio de sesión ni ningún dato personal (como nombre, correo electrónico o ubicación).
+No se recopila información de uso, analítica ni identificadores de dispositivo.
+
+5. Seguridad de la información
+
+Dado que la información se almacena únicamente en el dispositivo del usuario, la seguridad depende del propio control que el usuario tenga sobre su dispositivo.
+Titimichi no tiene acceso remoto a la información ni capacidad para modificarla fuera del entorno local.
+
+6. Compartición de información
+
+La aplicación no comparte información con terceros. Las imágenes, eventos e invitaciones son de uso exclusivo del usuario.
+
+7. Cambios en esta política
+
+Podemos actualizar esta Política de Privacidad ocasionalmente. Cualquier cambio será reflejado en esta misma sección dentro de la aplicación o en su página de publicación.
+
+8. Contacto
+
+Si tienes preguntas o comentarios sobre esta Política de Privacidad, puedes comunicarte con el desarrollador al siguiente correo: francoenriquedeveloper@gmail.com
